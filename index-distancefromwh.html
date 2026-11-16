@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'none'; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  >
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="A private, offline estimate of your straight-line distance from the Trump White House.">
+  <title>How Far Am I From the Trump White House?</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to the distance calculator</a>
+
+  <header class="masthead" aria-label="Application heading">
+    <div class="masthead__rule" aria-hidden="true"></div>
+    <p class="eyebrow">A private, local distance check</p>
+    <p class="wordmark">1600 Pennsylvania Avenue</p>
+  </header>
+
+  <main id="main-content" class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="compass" aria-hidden="true">
+        <span class="compass__north">N</span>
+        <span class="compass__needle"></span>
+      </div>
+
+      <div class="hero__copy">
+        <p class="kicker">One point. One planet. One honest estimate.</p>
+        <h1 id="page-title">How far are you from the <span>Trump White House?</span></h1>
+        <p class="lede">
+          Use your device location—or enter coordinates yourself—to calculate the straight-line distance to the White House in Washington, D.C.
+        </p>
+      </div>
+    </section>
+
+    <section class="calculator" aria-labelledby="calculator-title">
+      <div class="calculator__intro">
+        <div>
+          <p class="section-label">Distance calculator</p>
+          <h2 id="calculator-title">Find your place on the map</h2>
+        </div>
+        <p class="privacy-badge"><span aria-hidden="true">●</span> Your location never leaves this browser</p>
+      </div>
+
+      <div class="primary-action">
+        <button id="locate-button" class="button button--primary" type="button">
+          <span class="button__icon" aria-hidden="true">⌖</span>
+          Use my current location
+        </button>
+        <p class="permission-note">Firefox will ask permission first. Nothing is stored.</p>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+
+      <section id="result" class="result" aria-labelledby="result-heading" aria-live="polite" hidden>
+        <p class="result__overline">Your estimated straight-line distance</p>
+        <h2 id="result-heading" class="result__headline">
+          <span id="miles-value">—</span>
+          <span class="result__unit">miles</span>
+        </h2>
+        <p class="result__secondary"><span id="kilometers-value">—</span> kilometers</p>
+
+        <div class="result__route" aria-hidden="true">
+          <span class="result__dot result__dot--you"></span>
+          <span class="result__line"></span>
+          <span class="result__star">★</span>
+        </div>
+
+        <dl class="result__details">
+          <div>
+            <dt>Your coordinates</dt>
+            <dd id="coordinates-value">—</dd>
+          </div>
+          <div>
+            <dt>Location accuracy</dt>
+            <dd id="accuracy-value">—</dd>
+          </div>
+          <div>
+            <dt>Reading taken</dt>
+            <dd id="timestamp-value">—</dd>
+          </div>
+        </dl>
+
+        <div class="result__actions">
+          <button id="check-again-button" class="button button--secondary" type="button">Check again</button>
+          <button id="show-manual-button" class="text-button" type="button">Enter different coordinates</button>
+        </div>
+      </section>
+
+      <details id="manual-panel" class="manual-panel">
+        <summary>Enter coordinates manually</summary>
+        <div class="manual-panel__body">
+          <p>
+            Use decimal coordinates if location permission is unavailable or you would rather not share your device location with the browser.
+          </p>
+          <form id="coordinate-form" novalidate>
+            <div class="field-grid">
+              <label class="field">
+                <span>Latitude</span>
+                <input id="latitude" name="latitude" type="text" inputmode="decimal" autocomplete="off" placeholder="40.7608" required>
+                <small>From −90 to 90</small>
+              </label>
+              <label class="field">
+                <span>Longitude</span>
+                <input id="longitude" name="longitude" type="text" inputmode="decimal" autocomplete="off" placeholder="−111.8910" required>
+                <small>From −180 to 180</small>
+              </label>
+            </div>
+            <p id="form-error" class="form-error" role="alert" hidden></p>
+            <button class="button button--manual" type="submit">Calculate this distance</button>
+          </form>
+        </div>
+      </details>
+    </section>
+
+    <aside class="method-note" aria-labelledby="method-title">
+      <p class="method-note__number" aria-hidden="true">01</p>
+      <div>
+        <h2 id="method-title">What this number means</h2>
+        <p>
+          This is the great-circle distance to latitude 38.8977, longitude −77.0365—not a driving route. Device accuracy and Earth's shape make it
+          an estimate, so the page reports sensible precision instead of pretending to know more than your device does.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>Private by design · Works offline · No affiliation with the White House or United States government</p>
+  </footer>
+</body>
+</html>
