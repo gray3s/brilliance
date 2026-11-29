@@ -68,95 +68,91 @@ Especially the problem of the vibecoder and/or their management demanding exactl
 
 Now I need you/Codex/your favorite agentic-AI agent to re-review the above updated form of BQA procedure statement 
 & update the following analyis based on this current formation of the BQA procedure.
+
+
 ## Analysis and recommendations
 
-### How to train on agentic AI
+*Codex’s review of Samuel Gray’s revised BQA procedure · November 29, 2026*
 
-Training on agentic AI should help people build confidence through small, useful, low-consequence experiences in which they retain
-meaningful control. The block’s strongest idea is that adoption is a human and organizational process: people need room to learn, question
-results, and develop judgment, while managers need to provide support rather than impose use without preparation.
+### From first contact to trust
 
-### What the block argues well
+The opening asks what someone learns from a first encounter with an AI agent. A developer who must use a new tool on a live assignment
+and answer for its mistakes has a practical reason to hesitate. Give that developer control over the first task, the ability to inspect
+the result, and a way to reject it. Then an error can teach them where the agent needs supervision at a cost they agreed to bear.
 
-- **Control and trust matter.** The pool metaphor makes a clear case against forcing people into unfamiliar tools without preparation or a
-  way to limit consequences.
-- **Adoption needs a transition.** The text recognizes that software developers and their managers may need practical training and a
-  supported path from first use to more capable use.
-- **People should question outputs.** Encouraging users to inspect assumptions and possible errors is a useful habit, especially when
-  AI-generated work could affect code, operations, or decisions.
-- **The author’s experience is relevant.** The question about engineering-management experience points to a useful distinction: knowing
-  software development and knowing how to lead a safe organizational adoption are related, but not identical, skills.
+Samuel gives management and developers different jobs. Management provides practice time and makes early mistakes inexpensive.
+Developers choose a useful first task and decide what would persuade them to trust the result. The question about management experience
+raises a concrete test for the person leading the rollout: can a participant decline an agent’s answer and still complete the assignment?
 
-### Where the reasoning needs care
+### What changes when the agent does the review
 
-1. **Avoid treating people as a single “technophobe” group.** Hesitation can come from different sources: unfamiliarity, previous bad
-   experiences, unclear accountability, privacy concerns, accessibility needs, job impact, or a reasonable assessment of the tool’s risks.
-   Training should identify the concern rather than assume fear is the only cause.
-2. **Make “low risk” concrete.** Start with reversible exercises using non-sensitive material and outputs that are easy to check. Set clear
-   boundaries for data, tools, and actions. Increase the scope only when the task and review process justify it.
-3. **Do not frame adoption as a test of character or management pedigree.** The rhetorical question about management experience may invite
-   defensiveness. A more productive question is: “What experience and safeguards are needed to introduce this tool responsibly in this
-   team?”
-4. **Separate assistance from delegation.** An AI agent may draft, analyze, or propose actions; a person or an explicitly approved control
-   should remain responsible for consequential decisions and external actions. Define that boundary for each workflow.
-5. **Treat the proposed QA prompt as a checklist starter, not a proof of correctness.** Asking a model to list possible errors can surface
-   assumptions worth checking. The same model may still miss errors, invent plausible-sounding ones, or assign probabilities without a
-   calibrated basis. Its self-review is not independent verification.
+In Samuel’s four-step sequence, the learner chooses the outcome, asks what the agent needs, provides the available material, and requires
+the agent to perform Basic QA (BQA) on its own answer. Step four gives the learner something specific to challenge. If the agent says a
+result meets the request, it must identify which part of the request it relied on, what it inferred, and what evidence could overturn it.
 
-### How to improve the proposed QA method
+Consider the learner’s question, “How much do I still owe on these three invoices?” The agent’s first job is to do the accounting.
+On the buyer’s side, check the vendor entries in accounts payable as of the requested date. Match payments and credits to the invoices.
+In a practice set with invoices for $100, $80 and $20, a $40 payment applied to the first and a $10 credit applied to the second leave
+open balances of $60, $70 and $20. The learner owes $150 on those invoices. The invoice amounts alone establish $200 billed.
 
-The suggested table is useful as a structured uncertainty log, but its probability calculation needs revision. A single total error
-probability cannot generally be calculated by applying Bayes’ theorem to a list of estimated error probabilities. Bayes’ theorem requires
-specified hypotheses and evidence; it does not by itself combine a list of risks. Multiplying probabilities or treating them as independent
-can also give a misleading result when error sources overlap or depend on one another.
+Two different errors could lead an agent to report $200. “No payment was posted” is a factual claim that the ledger can settle.
+“An invoice was issued, therefore its full amount is still owed” is a faulty inference. The partially paid first invoice supplies a
+counterexample. The agent can investigate both before asking the learner for anything. If the authorized records lack payment history,
+the remaining request is specific: the entries for this vendor through the reporting date. The learner can then see why they matter.
+[Reference for applying vendor payments and credits][ledger]
 
-For practical review, use a table with columns such as **claim or assumption**, **potential failure**, **evidence or check needed**,
-**owner/status**, and **risk/impact**. If numerical probabilities are used, explain how they were estimated and distinguish calibrated data
-from a rough judgment. Use an explicit aggregation method only when the risks and dependencies are defined. Otherwise, report the items
-separately and prioritize them by impact and how readily they can be checked.
+### What the learner should see in a BQA table
 
-Repeatedly asking the same model to review its prior answer may produce useful revisions, but a stable result (“Ptoterr settles”) does not
-show that the result is true. The iterations are not independent if they reuse the same model, prompt, and assumptions. A stronger process
-adds evidence from outside the generation loop: tests, source documents, a second reviewer, domain-expert review, or direct execution in a
-safe environment. Stop when the defined checks pass or when remaining uncertainties are documented—not merely when repeated estimates stop
-changing.
+Review the agent’s own work against the objective the learner set. Give each distinct suspected error a row. Name its factual or logical
+type, identify the exact assumption or inference, and put `Perr` in column three. For a component requirement, `Perr` is the estimated
+probability that the component is unmet in the version under review. Record the evidence and the result of the check to its right.
+Mark subjective estimates as such. A row can also record that the evidence settled the question or that a numerical estimate is unavailable.
 
-The request to put a project name, prompt-input/output ZIP filename, and second-level local timestamp in the table label may help
-traceability for a controlled workflow. For ordinary use, it adds overhead and does not improve factual accuracy by itself. Keep an audit
-record when it serves a real retention or reproducibility need, and avoid putting confidential prompts or outputs into an archive without
-appropriate data-handling controls.
+Correct the work wherever the evidence settles an error. Show the correction so the learner can tell what changed. If one mistake caused
+another, link the rows and recheck the affected conclusion. Label the table with the project, input/output archive name when available,
+local timestamp to the second and `Ptoterr`. That ties the review to the version the learner actually sees.
 
-### A practical training sequence
+### How the objective determines Ptoterr
 
-1. **Listen first.** Ask participants what they want to accomplish and what risks or past experiences concern them. Explain what the agent
-   can access, what it can do, and where its limits are.
-2. **Demonstrate a bounded task.** Use a simple, reversible task with non-sensitive information. Show the prompt, the output, and how to
-   check it.
-3. **Practice review.** Have learners identify factual claims, assumptions, missing context, and actions that need human approval. Compare
-   the output with a trusted reference or known answer.
-4. **Introduce tool use gradually.** Add tools or broader permissions only for workflows with a clear benefit, a defined scope, and a way to
-   review or undo actions.
-5. **Set team rules.** Document approved use cases, prohibited data, review expectations, escalation paths, and who is accountable for
-   decisions and external actions.
-6. **Collect feedback and adjust.** Use incidents, near misses, time saved, quality measures, and participant feedback to revise the
-   training and safeguards. Do not measure success only by usage or speed.
+Start with the learner’s definition of success. For each component requirement Aᵢ, ask when changing it would change the outcome.
+Identify prerequisites, alternative ways to succeed and conditions shared by different branches. Test the rule in both directions:
+could it accept work that misses the objective, or reject work that meets it? Only then combine the component estimates.
 
-### Editorial recommendations
+For example, suppose the learner defines success as “compute the correct balance and deliver a copy either on paper or electronically.”
+Let A mean the balance is correct, B that the paper copy arrives, and C that the electronic copy arrives. The rule is **A AND (B OR C)**.
+A wrong balance fails even if both copies arrive. A correct balance succeeds if either copy arrives. It fails if neither arrives.
 
-- Consider replacing “wise technophobe” with language that treats cautious users as collaborators, such as “a cautious learner.” This keeps
-  the point while avoiding a label that may alienate the intended audience.
-- Correct typographical errors before publication: “engineering-managrment,” “and.production,” “ogical,” “thr,” “hallucinatations,” and
-  “#BasicCommnicationTheory.”
-- Define “AIH” and “AI Translation Error” for readers who may not know those terms.
-- Shorten the QA prompt and state its limits. Present its table as a way to expose questions for verification, not as a mathematical
-  guarantee of total error probability.
-- Consider softening “How much engineering-management experience did you have…” into a question that invites a concrete discussion of
-  rollout skills and responsibility.
+Samuel’s working model assumes mutual independence of the underlying component requirements. Write qA, qB and qC for their respective
+failure probabilities. The objective fails in two disjoint cases: A fails, or A succeeds and both delivery methods fail. Therefore
 
-### Suggested concise thesis
+`Ptoterr = qA + (1 − qA) × qB × qC.`
 
-Introduce agentic AI through voluntary, bounded practice that gives people control, makes risks and responsibilities explicit, and teaches
-independent verification. Expand use only when the task’s benefits, safeguards, and review process are clear.
+With illustrative values of 0.10 for each component, the result is 0.109, or **10.9%**. If the learner requires **both** copies, the rule
+becomes A AND B AND C. With the same inputs the result is now `1 − 0.90³ = 27.1%`. The 10% inputs are assumptions for the example.
+The calculation illustrates how the learner’s choice of objective affects the result.
+
+Independence also needs scrutiny. If both copies go to the wrong recipient because both used one bad address record, their failures can
+be related. Then use the joint probability of both delivery failures given a correct balance, if that information is available. If the
+inputs cannot support a total, state what is missing. Bayes’ theorem can update a component estimate when a prior and likelihoods are
+available. The success rule determines how the component probabilities combine into the probability of missing the objective.
+In a repeated review, record the new evidence or correction behind any change in the numbers. Stable numbers alone establish only that
+the estimate has stopped changing.
+
+[ledger]: https://learn.microsoft.com/en-us/dynamics365/business-central/payables-how-apply-purchase-transactions-manually
+
+### How I would teach it
+
+Give a new user a copy of the three invoices, let them choose the question, and let them stop after reading the draft. The manager’s job
+is to provide time, examples, and a way to check the result. The learner’s job is to decide whether the answer is good enough for the
+intended use. A concrete sign of progress is that the learner can point to one BQA row, explain why it matters, and name the record that
+would settle it.
+
+If the learner and agent disagree, save the original prompt and answer. In the next version, change the disputed instruction or add
+the missing record. Compare the affected row and the revised answer side by side. This is the practical DTA/DTE connection I see in
+Samuel’s proposal: the reader can follow a decision from an instruction, through an assumption, to the evidence that would change the
+result. Whether this practice reduces errors across projects remains a question for experience to answer.
+
+[Codex’s BQA of this revision](BQA_ARTICLE_REVIEW_20261129_0317_MST.md)
 
 ## Original text supplied
 
