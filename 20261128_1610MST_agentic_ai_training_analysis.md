@@ -1,219 +1,181 @@
-Author: Samuel A. Gray III, All rights reserved | Timestamp: 2026-11-28 16:15 MST
+Author: Samuel A. Gray III, All rights reserved | Timestamp: 2026-11-29 04:20 MST
 
-# How to train on agentic AI: analysis and recommendations
+# Basic QA method — Revision 1
 
-**Prepared:** 2026-11-28 16:10 MST  
-**Project:** Agentic AI Training  
-**Source text timestamp:** 2026-11-28 15:15 MDT (as supplied)
+**Method revision:** Rev. 1 **Document revision:** Rev. 1 **Intended use:** Introduce vibecoders to agentic AI through controlled,
+inspectable practice and a visible method for checking agent work.
 
-Note that this analysis (by Codex) does not include the original prompt block so I will include it here: 
-20261128 1515MDT
-How to overcome an innate fear of digital technology and bond constructively with an agentic AI agent that you trust.
+## Purpose
 
-Everyone has a range of fears from primeval to cerebral. Just as they will demonstrate a fear of agentic AI 
-from First Contact to Acceptance & Trust. If the neophyte is forcibly introduced to something in a way which minimized their control 
-of the introduction & maximizes their consequence from the introduction, then they are likely to respond negatively, 
-building on their previous suspicions of earlier forced & negative interactions.
+Basic QA (BQA) is a structured review of an agentic AI response produced from a project prompt-set. It checks the factual and logical
+quality of the result and, when disclosed, the procedure the agent used to produce it. The prompt-set, available agent analysis, supporting
+material, and returned response form the review record.
 
-Thus the wise technophobe learns to learn & adapt to new tech in a conservative, gentle, low-risk "reward over risk" manner.
+BQA aims to make a repeatable, evidence-based assessment of a specific agent response, even when the response process is nondeterministic.
+It identifies which claims are supported, which inferences follow, which errors can be established, and what remains unresolved. It does
+not treat an agent's assertion as evidence that the assertion is true. The current method reports facts-and-logic findings and does not
+calculate `Ptoterr`.
 
-The wise "engineering manager" does not bind the limbs & tape the mouths of their employees and throw them into the agentic AI pool 
-over the safety-rail.
+The purpose of BQA is to give people entering agentic AI use a practical, low-risk way to inspect an agent's work, understand how it reached
+a result when its procedure is available, and decide whether the result is fit for the intended use. This supports user control, learning,
+and constructive trust through experience rather than requiring acceptance of an unchecked answer.
 
-The necessary intermediate steps to be taken are the decision of the software-developers who know that their management 
-wants them to adopt, and hopefully adapt, to agentic AI technology.
+## Scope
 
-But said management should develop a training-program to ease & accelerate that adoption.
+Review one specific project output at a time. Identify the exact prompt-set and response being checked. If the agent's intermediate analysis
+or source materials are available, include them. If they are unavailable, record that limitation and inspect the path from the prompt to the
+response using the evidence that is available.
 
-For those who continue to fear agentic AI:
-How much engineering-management experience did you have when you decided to promote your software-development experience 
-as a suitable background for agentic AI use?
+The target is the response produced by processing the prompt-set. BQA checks the final result against the prompt. It also checks the agent's
+procedure when that procedure or analysis is included in the available response record. BQA can examine only the prompt, result, procedure,
+evidence, and other materials made available to it. If the procedure is absent, report that it could not be reviewed. Do not infer that the
+procedure was valid merely because the final result is correct.
 
-In my opinion QA for agentic AI-based development & production should start & end with the following prompt:
+## Procedure
 
-"Are you sure that you have not made any logical or factual errors in your work so far? 
-If not, make 'basic QA' start with the "one table" question.
+### 1. Fix the instance under review
 
-Start the QA table by listing the type of potential error for which you suspect that the probability of your error is nonzero. 
-Add a new line for each unverified assumption and/or logical inference. List the associated estimated error probability 
-to the right of each line in a third column labeled "Perr". To the right of that column, for each Perr, on a line-by-line basis, 
-indicate the possible sources of error that contribute to each Perr in a Bayesian manner.
+Record the project name, prompt-set, exact output response, version or filename, local timestamp, and any prompt/input-plus-output archive.
+If no archive was supplied, record **Not supplied**. Do not silently substitute a different response or later project version.
 
-Finally for the table label, calculate Ptoterr using Bayes Theorem and display Ptoterr in the table label along with the project name, 
-project prompt-input+output response zip-file name and timestamp with the timestamp to the nearest second in local time".
+### 2. Identify the result and disclosed procedure
 
-Keep repeating that basic QA prompt using the set of previous responses as input to the next basic QA iteration, 
-until Ptoterr settles to a long-term value.
+Read the response and identify the final result and each disclosed procedural step, factual claim, assumption, inference, calculation, and
+conclusion. Relate each item to the prompt requirement it addresses. Derive checkable claims from the prompt and response, then conduct the
+checks independently. Keep result review separate from procedure review.
 
-This will allow the user to identify & examine their own "hallucinatations" independently before they accuse it of AIH & AI Translation Error.
+### 3. Check factual claims
 
-The above is an attempt to formulate a solution for my DTA/DTE hypothesis in a practical manner for you (Codex) 
-to use to perform basic QA (BQA) on your work, instead of evaluating your work according to your own procedure.
+For each factual claim, identify the source needed to establish it. Check project records, supplied evidence, or authoritative sources as
+appropriate. Record whether the claim is verified, contradicted, or unresolved. Distinguish what a record directly shows from what the
+response infers from it. If a reference is absent, incomplete, inaccessible, or does not support the claim, state what is missing.
 
-Short vibecoding summary:
-1: Tell your agentic AI agent what you want.
-2: Ask it what it needs from you to give you what you want.
-3: Give it what you think that it needs from you.
-4: Make it do BQA on what it has prepared to return to you.
+### 4. Check logic
 
-This avoids two major problems with "basic vibecoding":
--Arguing with the agent about the project...
--Not understanding why it has developed and validated what it has returned.
+For each inference, state its premises and conclusion. Check whether the premises support the conclusion. Try a counterexample, an
+alternative explanation, or a case where the premises hold but the conclusion fails. Record missing premises or conditions. Mark the
+inference valid, invalid, or unresolved, and explain the reason.
 
-You can then have your opinions, the agent will have its opinions. 
-The vibecoder can then either functionally disagree, update the prompt version & data & resubmit...
-or come to a compromise.
-Recursion solves all problems.
-Especially the problem of the vibecoder and/or their management demanding exactly what they want out of the agentic AI agent.
+For calculations, reproduce the computation and check the units, definitions, and requested output form. Check that the response answers the
+prompt as written and that the prompt's requirements were interpreted consistently.
 
-Now I need you/Codex/your favorite agentic-AI agent to re-review the above updated form of BQA procedure statement 
-& update the following analyis based on this current formation of the BQA procedure.
+### 5. Report findings
 
+Report findings for the result and disclosed procedure separately. For each, report factual support and logical validity as valid, invalid,
+or unresolved. A correct result does not establish that the procedure was correct. An invalid procedure may produce the correct answer by
+coincidence. If only the result is provided, assess the result and mark procedure review unavailable. Identify each confirmed factual or
+logical error and correct it when the evidence permits. Keep unresolved points distinct from confirmed errors.
 
-## Analysis and recommendations
+Use a table with these columns:
 
-*Codex’s review of Samuel Gray’s revised BQA procedure · November 29, 2026*
+| Column | What to record |
+|---|---|
+| Error type | Factual error or logical error |
+| Claim or inference | Exact response statement or reasoning step under review |
+| Evidence or premises | Records, sources, or stated premises relevant to the check |
+| Check and result | Verification, contradiction, counterexample, correction, or missing evidence |
+| Status | Valid, invalid, or unresolved, as applicable |
 
-### From first contact to trust
+The current BQA method sets aside numerical `Ptoterr`. Do not assign probabilities or calculate `Ptoterr` unless Samuel later restores that
+part of the method. Report factual support and logical validity directly. A correct result does not prove the procedure was valid. An
+incorrect procedure may produce a correct result by coincidence. If the procedure is unavailable, mark it unavailable rather than inferring
+that it was valid.
 
-The opening asks what someone learns from a first encounter with an AI agent. A developer who must use a new tool on a live assignment
-and answer for its mistakes has a practical reason to hesitate. Give that developer control over the first task, the ability to inspect
-the result, and a way to reject it. Then an error can teach them where the agent needs supervision at a cost they agreed to bear.
+## Revision history
 
-Samuel gives management and developers different jobs. Management provides practice time and makes early mistakes inexpensive.
-Developers choose a useful first task and decide what would persuade them to trust the result. The question about management experience
-raises a concrete test for the person leading the rollout: can a participant decline an agent’s answer and still complete the assignment?
+Save each BQA analysis of the same project output as a separate, timestamped revision. Label the first analysis **BQA Revision 1**. Label
+each subsequent analysis of that same output as the next revision and identify the prior BQA result it checks. Keep separate revision chains
+for distinct project outputs. If the project response changes materially, identify the new response version and start a separate chain
+unless Samuel directs otherwise.
 
-### What changes when the agent does the review
+Preserve the prompt-set, response, table, evidence, corrections, and unresolved issues in each revision. Never overwrite an earlier result.
+If a BQA result itself is reviewed, make that result the new response under review and state its factual and logical claims. Recursion
+can expose and correct an earlier BQA error when the later pass independently checks the claims, premises, and evidence. It does not
+guarantee correction. A later pass may repeat the same mistaken assumption, introduce a new error, or lack evidence needed to resolve the
+issue. Record each pass separately, identify corrections and their basis, and mark unresolved issues rather than claiming repetition
+alone proves the result. This keeps each iteration auditable and allows a later review to identify errors in an earlier review.
 
-In Samuel’s four-step sequence, the learner chooses the outcome, asks what the agent needs, provides the available material, and requires
-the agent to perform Basic QA (BQA) on its own answer. Step four gives the learner something specific to challenge. If the agent says a
-result meets the request, it must identify which part of the request it relied on, what it inferred, and what evidence could overturn it.
+## Examples of BQA implementation
 
-Consider the learner’s question, “How much do I still owe on these three invoices?” The agent’s first job is to do the accounting.
-On the buyer’s side, check the vendor entries in accounts payable as of the requested date. Match payments and credits to the invoices.
-In a practice set with invoices for $100, $80 and $20, a $40 payment applied to the first and a $10 credit applied to the second leave
-open balances of $60, $70 and $20. The learner owes $150 on those invoices. The invoice amounts alone establish $200 billed.
+These examples increase in prompt-set complexity. Each BQA checks the result and reviews the procedure only when the agent supplies it.
 
-Two different errors could lead an agent to report $200. “No payment was posted” is a factual claim that the ledger can settle.
-“An invoice was issued, therefore its full amount is still owed” is a faulty inference. The partially paid first invoice supplies a
-counterexample. The agent can investigate both before asking the learner for anything. If the authorized records lack payment history,
-the remaining request is specific: the entries for this vendor through the reporting date. The learner can then see why they matter.
-[Reference for applying vendor payments and credits][ledger]
+### Example 1 — Add two integers
 
-### What the learner should see in a BQA table
+**Prompt:** Add the integer values 1 and 2. Return the answer. **Response:** `3`.
 
-Review the agent’s own work against the objective the learner set. Give each distinct suspected error a row. Name its factual or logical
-type, identify the exact assumption or inference, and put `Perr` in column three. For a component requirement, `Perr` is the estimated
-probability that the component is unmet in the version under review. Record the evidence and the result of the check to its right.
-Mark subjective estimates as such. A row can also record that the evidence settled the question or that a numerical estimate is unavailable.
+| Review target | Type | Check | Finding |
+|---|---|---|---|
+| Result | Logical/arithmetic | Recompute `1 + 2`. | `3` is correct. |
+| Procedure | Unavailable | No steps were included. | Cannot determine how the agent reached `3`. |
 
-Correct the work wherever the evidence settles an error. Show the correction so the learner can tell what changed. If one mistake caused
-another, link the rows and recheck the affected conclusion. Label the table with the project, input/output archive name when available,
-local timestamp to the second and `Ptoterr`. That ties the review to the version the learner actually sees.
+The result is correct. The procedure is unavailable. BQA does not infer a valid method from a correct answer.
 
-### How the objective determines Ptoterr
+### Example 2 — Apply invoice payments and credits
 
-Start with the learner’s definition of success. For each component requirement Aᵢ, ask when changing it would change the outcome.
-Identify prerequisites, alternative ways to succeed and conditions shared by different branches. Test the rule in both directions:
-could it accept work that misses the objective, or reject work that meets it? Only then combine the component estimates.
+**Prompt-set:** Invoice A is $100, Invoice B is $80, and Invoice C is $20. A $40 payment is applied to A. A $10 credit is applied to B.
+Report the total remaining balance and show the calculation. **Response:** A has $60 due, B has $70 due, and C has $20 due, for a total of
+$150. The calculation is `($100−$40)+($80−$10)+$20`.
 
-For example, suppose the learner defines success as “compute the correct balance and deliver a copy either on paper or electronically.”
-Let A mean the balance is correct, B that the paper copy arrives, and C that the electronic copy arrives. The rule is **A AND (B OR C)**.
-A wrong balance fails even if both copies arrive. A correct balance succeeds if either copy arrives. It fails if neither arrives.
+| Review target | Type | Check | Finding |
+|---|---|---|---|
+| Facts | Factual | Compare the amounts and allocations with the supplied prompt-set. | The response uses each supplied amount and allocation correctly. |
+| Result | Arithmetic | Recompute `60+70+20`. | The total is $150. |
+| Procedure | Logical/arithmetic | Check that each payment or credit is applied to the designated invoice before summing. | The disclosed steps follow the supplied allocation rules. |
 
-Samuel’s working model assumes mutual independence of the underlying component requirements. Write qA, qB and qC for their respective
-failure probabilities. The objective fails in two disjoint cases: A fails, or A succeeds and both delivery methods fail. Therefore
+The result and disclosed procedure are valid for the supplied records. If the response omitted the calculation, BQA could still check the
+total but would mark the procedure unavailable.
 
-`Ptoterr = qA + (1 − qA) × qB × qC.`
+### Example 3 — Reconcile a filtered, converted report
 
-With illustrative values of 0.10 for each component, the result is 0.109, or **10.9%**. If the learner requires **both** copies, the rule
-becomes A AND B AND C. With the same inputs the result is now `1 − 0.90³ = 27.1%`. The 10% inputs are assumptions for the example.
-The calculation illustrates how the learner’s choice of objective affects the result.
+**Prompt-set:** Prepare a report of open invoices as of March 31. Include only invoices with status `OPEN`, exclude `VOID`, apply posted
+payments and credits through March 31, and convert each remaining CAD balance to USD at the supplied rate of 0.74 USD per CAD. Use the
+records below and show the filtering and calculation steps.
 
-Independence also needs scrutiny. If both copies go to the wrong recipient because both used one bad address record, their failures can
-be related. Then use the joint probability of both delivery failures given a correct balance, if that information is available. If the
-inputs cannot support a total, state what is missing. Bayes’ theorem can update a component estimate when a prior and likelihoods are
-available. The success rule determines how the component probabilities combine into the probability of missing the objective.
-In a repeated review, record the new evidence or correction behind any change in the numbers. Stable numbers alone establish only that
-the estimate has stopped changing.
+| Record | Amount | Currency | Status | Posted adjustment through March 31 |
+|---|---:|---|---|---:|
+| I-1 | 100 | CAD | OPEN | Payment 20 CAD |
+| I-2 | 50 | CAD | VOID | None |
+| I-3 | 40 | USD | OPEN | Credit 5 USD |
 
-[ledger]: https://learn.microsoft.com/en-us/dynamics365/business-central/payables-how-apply-purchase-transactions-manually
+**Response:** Include I-1 and I-3, exclude I-2. I-1 has 80 CAD open, converted at 0.74 to 59.20 USD. I-3 has 35 USD open. The total open
+balance is 94.20 USD.
 
-### How I would teach it
+| Review target | Type | Check | Finding |
+|---|---|---|---|
+| Factual inputs | Factual | Compare status, amount, adjustments, cutoff date, and rate with the supplied records. | Values match the prompt-set. |
+| Filtering | Logical | Include `OPEN` records and exclude `VOID` records. | I-1 and I-3 are included, and I-2 is excluded. |
+| Adjustments | Logical/arithmetic | Subtract posted adjustments from included invoice balances. | I-1 is 80 CAD, and I-3 is 35 USD. |
+| Conversion | Arithmetic | Multiply 80 CAD by 0.74 USD/CAD. | I-1 converts to 59.20 USD. |
+| Total | Arithmetic | Add 59.20 USD and 35 USD. | Total is 94.20 USD. |
+| Procedure | Logical | Trace the disclosed filtering, adjustment, conversion, and summation steps. | Steps match the prompt and support the result. |
 
-Give a new user a copy of the three invoices, let them choose the question, and let them stop after reading the draft. The manager’s job
-is to provide time, examples, and a way to check the result. The learner’s job is to decide whether the answer is good enough for the
-intended use. A concrete sign of progress is that the learner can point to one BQA row, explain why it matters, and name the record that
-would settle it.
+The facts are supported by the supplied prompt-set, and the disclosed logic and arithmetic are valid. If the agent had returned only
+`$94.20`, BQA could verify that result from the records but could not inspect the hidden procedure. If a procedure used an invalid rule but
+happened to produce $94.20, result validity and procedure validity would receive different findings.
 
-If the learner and agent disagree, save the original prompt and answer. In the next version, change the disputed instruction or add
-the missing record. Compare the affected row and the revised answer side by side. This is the practical DTA/DTE connection I see in
-Samuel’s proposal: the reader can follow a decision from an instruction, through an assumption, to the evidence that would change the
-result. Whether this practice reduces errors across projects remains a question for experience to answer.
+**General finding format:** State which facts are verified, contradicted, or unresolved. Separately state which reasoning steps are valid,
+invalid, or unresolved. Identify the specific error and its effect on the result. Keep the prompt-set, response, disclosed procedure, and
+evidence attached to the saved BQA revision. No `Ptoterr` is calculated under this method.
 
-[Codex’s BQA of this revision](BQA_ARTICLE_REVIEW_20261129_0317_MST.md)
+## Building user trust through progressive tasks
 
-## Original text supplied
+BQA can support a user's developing trust in an agent when the user begins with simple prompt-sets and advances to more complex tasks
+only as the results and disclosed procedures remain understandable and reliable. The user reviews each response, checks the available
+reasoning, and records errors or unresolved claims. As prompt-sets add more facts, dependencies, and steps of analysis, the user can
+observe whether the agent continues to reason correctly.
 
-The block below is reproduced as supplied, including its wording, spelling, punctuation, and line breaks.
+The user may stop increasing task complexity when an error or pattern of errors reduces confidence in the agent's reasoning. The user
+can then revise the prompt-set, adjust the agent or its instructions, or try a different agent, and inspect the resulting response
+through another round of BQA. Repeated BQA runs can reveal recurring strengths and weaknesses, though runs by the same agent may repeat
+the same failure mode. The record helps the user decide which tasks the agent can support and where closer review is needed. Trust
+remains the user's judgment based on observed performance, not a guarantee produced by BQA.
 
-```text
-How to train on agentic AI
-Samuel Gray III
-You
+### Distinguishing logical and arithmetic errors
 
-20261128 1515MDT
+Logical errors concern whether a conclusion follows from its premises. Arithmetic errors concern whether a numerical operation was
+calculated correctly. They can occur separately or together.
 
-How to overcome an innate fear of digital technology and bond constructively with an agentic AI agent that you trust.
-
-Everyone has a range of fears from primeval to cerebral. Just as they will demonstrate a fear of agentic AI from First Contact to Acceptance
-and Trust. If the neophyte is forcibly introduced to something in a way which minimized their control of the introduction and maximises
-their consequence from the introduction, then they are likely to respond to the experience in a negative way, building on their previous
-suspicions of earlier forced and negative interactions.
-
-This the wise technophobe learns to learn and adapt to new technology in a conservative, gentle, low-risk "reward over risk" manner.
-
-The wise "engineering manager" does not bind the hands and feet and tape the mouths of their employees and throw them over the safety-rail
-into the agentic AI pool.
-
-The necessary intermediate steps to be taken are the decision of the software-developers who know that their management wants them to adopt,
-and hopefully adapt, to agentic AI technology.
-
-But said management should develop a training-program to ease and accelerate that adoption.
-
-Now I have to ask those who continue to fear agentic AI. How much engineering-managrment experience did you have when you decided to promote
-your software-development experience as a suitable background for agentic AI use?
-
-In my opinion...whatever it is worth to you...QA for agentic AI-based development.and production should start and end with the following
-prompt:
-
-"Are you sure that you have not made any logical or factual errors in your work so far? If not, just in case, make 'basic QA' start with one
-table question.
-
-Start the QA table by listing the type of potential error for which you suspect that the probability of your error is nonzero. Add a new
-line for each unverified assumption and/or ogical inference. List the associated estimated error probability to the right of each line in a
-third column labeled "Perr". To the right of that column, for each Perr, indicate the possible sources of error that contribute to Perr in a
-Bayesian manner.
-
-Finally for the table label, calculate Ptoterr using Bayes Theorem and display Ptoterr in the table label along with the project name,
-project prompt-input+output response zip-file name and timestamp with the timestamp to the nearest second in local time".
-
-Keep repeating that basic QA prompt using the set of previous responses as input to thr next basic QA iteration, until Ptoterr settles to a
-long-term value.
-
-This will allow the user to identify and examine their own 'hallucinatations' independently of agentic AI before they accuse the agentic AI
-of AIH and AI Translation Error.
-
-#BasicCommnicationTheory
-
-#CheckYourAssumptions
-
-#JustAskCodex
-
-#VibecodingMafia
-
-
-Sam Gray
-gray3s@outlook.com
-```
+For example, `1+1=2` does not imply `1*1=2`. The statement that the first equation does not establish the second is logically correct.
+The equation `1*1=2` is arithmetically incorrect. If an agent presents the first equation as its reason for asserting the second, the
+response contains both a logical error in the inference and an arithmetic error in the resulting equation. If it merely says the first
+equation does not imply the second, its logic is valid and no incorrect multiplication result has been asserted.
