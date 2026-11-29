@@ -57,15 +57,16 @@ Short vibecoding summary:
 4: Make it do BQA on what it has prepared to return to you.
 
 This avoids two major problems with "basic vibecoding":
--Arguing with the agent about the project-contents
+-Arguing with the agent about the project...
 -Not understanding why it has developed and validated what it has returned.
 
-You can then have your opinons, the agent will have its opinions. 
-The vibecoder can then either functionally disagree, update the prompt version & data & resubmit...or come to a compromise.
+You can then have your opinions, the agent will have its opinions. 
+The vibecoder can then either functionally disagree, update the prompt version & data & resubmit...
+or come to a compromise.
 Recursion solves all problems.
 Especially the problem of the vibecoder and/or their management demanding exactly what they want out of the agentic AI agent.
 
-Now I need you/Codex to re-review the above updated form of BQA procedure statement 
+Now I need you/Codex/your favorite agentic-AI agent to re-review the above updated form of BQA procedure statement 
 & update the following analyis based on this current formation of the BQA procedure.
 ## Analysis and recommendations
 
