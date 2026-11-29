@@ -20,28 +20,16 @@ Thus the wise technophobe learns to learn & adapt to new tech in a conservative,
 The wise "engineering manager" does not bind the limbs & tape the mouths of their employees and throw them into the agentic AI pool 
 over the safety-rail.
 
-
 The necessary intermediate steps to be taken are the decision of the software-developers who know that their management 
 wants them to adopt, and hopefully adapt, to agentic AI technology.
 
-
-
 But said management should develop a training-program to ease & accelerate that adoption.
 
-
-
-For those who continue to fear agentic AI. 
-
-
-
+For those who continue to fear agentic AI:
 How much engineering-management experience did you have when you decided to promote your software-development experience 
 as a suitable background for agentic AI use?
 
-
-
 In my opinion QA for agentic AI-based development & production should start & end with the following prompt:
-
-
 
 "Are you sure that you have not made any logical or factual errors in your work so far? 
 If not, make 'basic QA' start with the "one table" question.
@@ -51,26 +39,34 @@ Add a new line for each unverified assumption and/or logical inference. List the
 to the right of each line in a third column labeled "Perr". To the right of that column, for each Perr, on a line-by-line basis, 
 indicate the possible sources of error that contribute to each Perr in a Bayesian manner.
 
-
-
 Finally for the table label, calculate Ptoterr using Bayes Theorem and display Ptoterr in the table label along with the project name, 
 project prompt-input+output response zip-file name and timestamp with the timestamp to the nearest second in local time".
-
-
 
 Keep repeating that basic QA prompt using the set of previous responses as input to the next basic QA iteration, 
 until Ptoterr settles to a long-term value.
 
-
-
 This will allow the user to identify & examine their own "hallucinatations" independently before they accuse it of AIH & AI Translation Error.
-
-
 
 The above is an attempt to formulate a solution for my DTA/DTE hypothesis in a practical manner for you (Codex) 
 to use to perform basic QA (BQA) on your work, instead of evaluating your work according to your own procedure.
 
+Short vibecoding summary:
+1: Tell your agentic AI agent what you want
+2: Ask it what it needs to give you what you want
+3: Give it what you think that it needs
+4: Make it do BQA on what it has prepared to return to you
 
+This avoids two major problems with "basic vibecoding":
+-Arguing with the agent about the project-contents
+-Not understanding why it has developed and validated what it has returned.
+
+You can then have your opinons, the agent will have its opinions. 
+The vibecoder can then either functionally disagree, update the prompt version & data & resubmit...or come to a compromise.
+Recursion solves all problems.
+Especially the problem of the vibecoder and/or their management demanding exactly what they want out of the agentic AI agent.
+
+Now I need you/Codex to re-review the above updated form of BQA procedure statement 
+& update the following analyis based on this current formation of the BQA procedure.
 ## Analysis and recommendations
 
 ### How to train on agentic AI
