@@ -6,6 +6,26 @@ Author: Samuel A. Gray III, All rights reserved | Timestamp: 2026-11-28 16:15 MS
 **Project:** Agentic AI Training  
 **Source text timestamp:** 2026-11-28 15:15 MDT (as supplied)
 
+Note that this analysis (by Codex) does not include the original block so I will include it here: 
+In my opinion...whatever it is worth to you...QA for agentic AI-based development and production should start and end with the following prompt:
+"Are you sure that you have not made any logical or factual errors in your work so far? 
+If not, just in case, make 'basic QA' start with one table question.
+Start the QA table by listing the type of potential error for which you suspect that the probability of your error is nonzero. 
+Add a new line for each unverified assumption and/or ogical inference. 
+List the associated estimated error probability to the right of each line in a third column labeled "Perr". 
+To the right of that column, for each Perr, indicate the possible sources of error that contribute to Perr in a Bayesian manner.
+
+Finally for the table label, calculate Ptoterr using Bayes Theorem and display Ptoterr in the table label 
+along with the project name, project prompt-input+output response zip-file name and timestamp 
+with the timestamp to the nearest second in local time".
+
+Keep repeating that basic QA prompt using the set of previous responses as input to the next basic QA iteration, 
+until Ptoterr settles to a long-term value.
+
+In summary, the basic QA procedure I have written up and given to you (Codex) above is an attempt to formulate 
+my DTA/DTE hypothesis in a rough but practical manner for you to use to perform basic QA (BQA) according to my procedure on your work. 
+The trick is going to be getting you to follow that "basic QA" procedure. I.e. the BQA procedure.
+
 ## Analysis and recommendations
 
 ### How to train on agentic AI
