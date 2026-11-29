@@ -52,8 +52,8 @@ to use to perform basic QA (BQA) on your work, instead of evaluating your work a
 
 Short vibecoding summary:
 1: Tell your agentic AI agent what you want
-2: Ask it what it needs to give you what you want
-3: Give it what you think that it needs
+2: Ask it what it needs from you to give you what you want
+3: Give it what you think that it needs from you
 4: Make it do BQA on what it has prepared to return to you
 
 This avoids two major problems with "basic vibecoding":
