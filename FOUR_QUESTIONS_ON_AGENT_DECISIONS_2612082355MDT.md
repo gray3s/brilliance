@@ -1,7 +1,7 @@
 Samuel A. Gray III, All Rights Reserved
 Chapter 2: taking agentic AI seriously as a thought-engine
 
-I posed these 4 qustions to Codex to get it to try to explian how it approaches user prompts and resolves them.
+I posed these 4 qustions to Codex to get it to try to explain how it approaches user prompts and resolves them.
 Basically I wanted to ask it general questions and see what it chose to tell me in response. 
 
 It was suprisingly lucid in its explanation, starting with pedantic resources and finishing with cogent thoughts that 
